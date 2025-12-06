@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tất cả tranh - Greentosan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Tất cả tranh của Greentosan được hiển thị trong một trang."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="all-pictures-page">
+<header class="site-header">
+  <div class="site-header-inner">
+    <div class="logo">
+      <span class="logo-mark">G</span>
+      <span class="logo-text">Greentosan<span class="logo-highlight">Art</span></span>
+    </div>
+    <nav class="nav">
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-list">
+        <li><a href="index.html" data-i18n="all_nav_home">Trang chính</a></li>
+        <li><a href="#gallery" data-i18n="all_nav_all">Tất cả tranh</a></li>
+      </ul>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="vi">VI</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="gallery" class="section">
+    <div class="section-header">
+      <h2 data-i18n="all_title">Tất cả tranh</h2>
+      <p data-i18n="all_desc">
+        Tất cả tranh của Greentosan (click để xem chi tiết).
+      </p>
+    </div>
+
+    <div class="gallery-filters">
+      <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Tất cả</button>
+      <button class="filter-btn" data-filter="portrait" data-i18n="filter_portrait">Portrait</button>
+      <button class="filter-btn" data-filter="environment" data-i18n="filter_environment">Environment</button>
+      <button class="filter-btn" data-filter="personal" data-i18n="filter_personal">Personal</button>
+    </div>
+
+    <div id="galleryGrid" class="gallery-grid">
+      <!-- JS render full-size images -->
+    </div>
+  </section>
+</main>
+
+<!-- MODAL giống trang chính -->
+<div id="artworkModal" class="modal" aria-hidden="true">
+  <div class="modal-backdrop"></div>
+  <div class="modal-content" role="dialog" aria-modal="true">
+    <button class="modal-close" aria-label="Đóng chi tiết tranh">×</button>
+    <div class="modal-body">
+      <div class="modal-image-wrapper">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal-info">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription" class="modal-description"></p>
+        <ul class="modal-meta">
+          <li><strong>Năm:</strong> <span id="modalYear"></span></li>
+          <li><strong>Medium:</strong> <span id="modalMedium"></span></li>
+          <li><strong>Client:</strong> <span id="modalClient"></span></li>
+        </ul>
+        <a
+          id="modalContactLink"
+          href="index.html#contact"
+          class="btn ghost small"
+          data-i18n="modal_contact_button"
+        >
+          Liên hệ về bức tranh này
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>
+    © <span id="year"></span> Greentosan.
+    <span data-i18n="footer_rights">Tất cả các quyền được bảo lưu.</span>
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

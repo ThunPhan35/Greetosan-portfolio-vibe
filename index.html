@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Greentosan - Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio của Greentosan — gallery tranh và form liên hệ commission."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="home-page">
+<header class="site-header">
+  <div class="site-header-inner">
+    <div class="logo">
+      <span class="logo-mark">G</span>
+      <span class="logo-text">Greentosan<span class="logo-highlight">Art</span></span>
+    </div>
+    <nav class="nav">
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-list">
+        <li><a href="#home" data-i18n="nav_home">Trang chủ</a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+        <li><a href="#about" data-i18n="nav_about">Giới thiệu</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Liên hệ</a></li>
+        <li><a href="all-pictures.html" target="_blank" data-i18n="nav_all_pictures">Tất cả tranh</a></li>
+      </ul>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="vi">VI</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HOME / HERO -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="hero-tagline" data-i18n="hero_tagline">Illustrator / Concept Artist</p>
+      <h1 data-i18n="hero_title">
+        Xin chào, mình là <span class="accent">Greentosan</span>.
+      </h1>
+      <p class="hero-desc" data-i18n="hero_desc">
+        Mình chuyên vẽ minh hoạ nhân vật, bìa sách và poster với tông màu giàu cảm xúc.
+      </p>
+      <div class="hero-actions">
+        <a href="#gallery" class="btn primary" data-i18n="hero_btn_gallery">Xem gallery</a>
+        <a href="#contact" class="btn ghost" data-i18n="hero_btn_contact">Liên hệ commission</a>
+      </div>
+      <div class="hero-meta">
+        <span data-i18n="hero_meta_1">Freelance artist</span>
+        <span data-i18n="hero_meta_2">Nhận commission quốc tế</span>
+      </div>
+    </div>
+    <div class="hero-featured">
+      <div class="hero-avatar-card">
+        <div class="hero-avatar-frame">
+          <img src="assets/avatar.png" alt="Chân dung Greentosan" />
+        </div>
+        <div class="hero-avatar-info">
+          <p data-i18n="hero_avatar_info">
+            Hiện đang sống và làm việc tại Thành Phố Hồ Chí Minh.
+          </p>
+        </div>
+      </div>
+      <div class="hero-featured-note">
+        <p data-i18n="hero_featured_note">
+          Một vài tranh gần đây của mình, kéo xuống để xem thêm.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section">
+    <div class="section-header">
+      <h2 data-i18n="gallery_title">Gallery</h2>
+      <p data-i18n="gallery_desc">
+        Những bức tranh mình thích nhất. Click vào để xem chi tiết.
+      </p>
+    </div>
+
+    <div class="gallery-filters">
+      <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Tất cả</button>
+      <button class="filter-btn" data-filter="portrait" data-i18n="filter_portrait">Portrait</button>
+      <button class="filter-btn" data-filter="environment" data-i18n="filter_environment">Environment</button>
+      <button class="filter-btn" data-filter="personal" data-i18n="filter_personal">Personal</button>
+    </div>
+
+    <div id="galleryGrid" class="gallery-grid">
+      <!-- JS sẽ render card tranh vào đây -->
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section section-alt">
+    <div class="section-header">
+      <h2 data-i18n="about_title">Giới thiệu</h2>
+      <p data-i18n="about_desc">Một chút về mình và phong cách vẽ.</p>
+    </div>
+
+    <div class="about-content">
+      <div class="about-photo">
+        <img src="assets/avatar.jpg" alt="Greentosan portrait" />
+      </div>
+      <div class="about-text">
+        <h3 data-i18n="about_heading">Xin chào, mình là Greentosan.</h3>
+        <p data-i18n="about_text">
+          Mình là artist làm việc chủ yếu trong mảng minh hoạ nhân vật và poster.
+          Yêu thích màu sắc, ánh sáng và những câu chuyện nhỏ trong mỗi bức tranh.
+        </p>
+        <ul class="about-list">
+          <li data-i18n="about_item_style">
+            <strong>Phong cách:</strong> Digital painting, semi-realistic, fantasy
+          </li>
+          <li data-i18n="about_item_tools">
+            <strong>Công cụ:</strong> Photoshop, Procreate, Clip Studio Paint
+          </li>
+          <li data-i18n="about_item_based">
+            <strong>Làm việc tại:</strong> Hà Nội (VN) · Nhận job online
+          </li>
+        </ul>
+        <div class="social-links">
+          <a href="https://www.facebook.com/greento.san" target="_blank" rel="noreferrer">
+            Facebook
+          </a>
+          <a href="https://www.instagram.com/greentosan" target="_blank" rel="noreferrer">
+            Instagram
+          </a>
+          <a href="https://vgen.co/Greento" target="_blank" rel="noreferrer">
+            VGen
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="section-header">
+      <h2 data-i18n="contact_title">Liên hệ</h2>
+      <p data-i18n="contact_desc">
+        Nếu bạn muốn commission hoặc hợp tác, gửi cho mình vài dòng nhé.
+      </p>
+    </div>
+
+    <div class="contact-wrapper">
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="name" data-i18n="contact_label_name">Tên *</label>
+          <input
+            type="text"
+            id="name"
+            required
+            placeholder="Tên hoặc nickname của bạn"
+            data-i18n-placeholder="contact_placeholder_name"
+          />
+        </div>
+        <div class="form-group">
+          <label for="email" data-i18n="contact_label_email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            required
+            placeholder="email@example.com"
+            data-i18n-placeholder="contact_placeholder_email"
+          />
+        </div>
+        <div class="form-group">
+          <label for="subject" data-i18n="contact_label_subject">Tiêu đề</label>
+          <input
+            type="text"
+            id="subject"
+            placeholder="VD: Commission bìa sách / poster"
+            data-i18n-placeholder="contact_placeholder_subject"
+          />
+        </div>
+        <div class="form-group">
+          <label for="message" data-i18n="contact_label_message">Nội dung *</label>
+          <textarea
+            id="message"
+            rows="5"
+            required
+            placeholder="Mô tả ngắn về project, deadline, budget (nếu có)..."
+            data-i18n-placeholder="contact_placeholder_message"
+          ></textarea>
+        </div>
+        <button type="submit" class="btn primary full-width" data-i18n="contact_submit">
+          Gửi
+        </button>
+        <p id="formStatus" class="form-status"></p>
+      </form>
+
+      <div class="contact-info">
+        <h3 data-i18n="contact_direct_title">Hoặc liên hệ trực tiếp</h3>
+        <p>
+          Email:
+          <!-- ĐỔI email này thành email thật của bạn -->
+          <a href="mailto:youremail@example.com">youremail@example.com</a>
+        </p>
+        <p>
+          Facebook:
+          <a href="https://www.facebook.com/greento.san" target="_blank" rel="noreferrer">
+            facebook.com/greento.san
+          </a>
+        </p>
+        <p>
+          Instagram:
+          <a href="https://www.instagram.com/greentosan" target="_blank" rel="noreferrer">
+            @greentosan
+          </a>
+        </p>
+        <p>
+          VGen:
+          <a href="https://vgen.co/Greento" target="_blank" rel="noreferrer">
+            vgen.co/Greento
+          </a>
+        </p>
+        <p data-i18n="contact_direct_reply_time">
+          Thường trả lời trong 1–2 ngày làm việc.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- MODAL ARTWORK DETAIL -->
+<div id="artworkModal" class="modal" aria-hidden="true">
+  <div class="modal-backdrop"></div>
+  <div class="modal-content" role="dialog" aria-modal="true">
+    <button class="modal-close" aria-label="Đóng chi tiết tranh">×</button>
+    <div class="modal-body">
+      <div class="modal-image-wrapper">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal-info">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription" class="modal-description"></p>
+        <ul class="modal-meta">
+          <li><strong>Năm:</strong> <span id="modalYear"></span></li>
+          <li><strong>Medium:</strong> <span id="modalMedium"></span></li>
+          <li><strong>Client:</strong> <span id="modalClient"></span></li>
+        </ul>
+        <a
+          id="modalContactLink"
+          href="#contact"
+          class="btn ghost small"
+          data-i18n="modal_contact_button"
+        >
+          Liên hệ về bức tranh này
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>
+    © <span id="year"></span> Greentosan.
+    <span data-i18n="footer_rights">Tất cả các quyền được bảo lưu.</span>
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
