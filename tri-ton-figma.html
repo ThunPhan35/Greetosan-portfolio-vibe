@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tri Tôn - Du Lịch Đất Sơn Địa</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #1a1a1a;
+      line-height: 1.6;
+      background: #ffffff;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+      width: 100%;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') center / cover;
+      background-attachment: fixed;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #ffffff;
+      position: relative;
+      padding: 40px 20px;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 56px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 24px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 32px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn-primary {
+      padding: 14px 32px;
+      border-radius: 999px;
+      background: #2E5E4E;
+      color: #ffffff;
+      border: none;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: inline-block;
+      text-decoration: none;
+    }
+
+    .btn-primary:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 30px rgba(46, 94, 78, 0.4);
+    }
+
+    /* ===== INTRO SECTION ===== */
+    .intro-section {
+      padding: 80px 10%;
+      background: #ffffff;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .intro-text {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #333333;
+    }
+
+    /* ===== SECTION CONTAINER ===== */
+    .section-container {
+      padding: 80px 10%;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 40px;
+      color: #2E5E4E;
+      line-height: 1.2;
+    }
+
+    /* ===== CARDS GRID ===== */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .nav-card {
+      background: #F8F6F1;
+      padding: 40px 30px;
+      border-radius: 16px;
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+      color: #2E5E4E;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 140px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .nav-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      border-color: #2E5E4E;
+    }
+
+    /* ===== DESTINATION GRID ===== */
+    .destination-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .destination-card {
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #e5e5e5;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .destination-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    }
+
+    .destination-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .destination-card h3 {
+      padding: 20px 20px 8px;
+      font-size: 20px;
+      font-weight: 700;
+      color: #2E5E4E;
+    }
+
+    .destination-card p {
+      padding: 0 20px 20px;
+      font-size: 14px;
+      color: #666666;
+      margin: 0;
+    }
+
+    /* ===== FOOD GRID ===== */
+    .food-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .food-card {
+      background: #F8F6F1;
+      padding: 40px 30px;
+      border-radius: 16px;
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+      color: #2E5E4E;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 120px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .food-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      border-color: #2E5E4E;
+    }
+
+    /* ===== TIMELINE ===== */
+    .timeline {
+      max-width: 900px;
+      margin: 40px auto 0;
+    }
+
+    .timeline-item {
+      padding: 24px 0 24px 30px;
+      border-left: 3px solid #2E5E4E;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333333;
+      margin-bottom: 8px;
+    }
+
+    .timeline-item strong {
+      color: #2E5E4E;
+      font-weight: 700;
+    }
+
+    /* ===== CONTENT SECTION ===== */
+    .content-section {
+      padding: 80px 10%;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .content-section p {
+      font-size: 16px;
+      line-height: 1.8;
+      color: #333333;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* ===== FOOTER ===== */
+    .site-footer {
+      background: #1a1a1a;
+      color: #ffffff;
+      text-align: center;
+      padding: 48px 20px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .cards-grid,
+      .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      .section-title {
+        font-size: 28px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .cards-grid,
+      .destination-grid,
+      .food-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .intro-section,
+      .section-container,
+      .content-section {
+        padding: 60px 5%;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .section-title {
+        font-size: 24px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .cards-grid,
+      .destination-grid,
+      .food-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .intro-section,
+      .section-container,
+      .content-section {
+        padding: 40px 5%;
+      }
+
+      .hero h1 {
+        font-size: 24px;
+      }
+
+      .hero p {
+        font-size: 14px;
+      }
+
+      .section-title {
+        font-size: 20px;
+      }
+
+      .btn-primary {
+        padding: 12px 24px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>TRI TÔN: NƠI ĐỒNG BẰNG GẶP GỠ NÚI ĐỒI</h1>
+      <p>Khám phá miền bán sơn địa độc bản – nơi núi non, văn hóa và thiên nhiên giao thoa.</p>
+      <button class="btn-primary">Khám phá hành trình</button>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro-section">
+    <p class="intro-text">
+      Tri Tôn – Lời hồi đáp của tự nhiên giữa lòng châu thổ. Đây không chỉ là chuyến đi, mà là hành trình detox tâm hồn, nơi con người tìm lại sự tĩnh lặng bên hồ nước xanh ngọc và chạm vào chiều sâu văn hóa đa dân tộc.
+    </p>
+  </section>
+
+  <!-- NAVIGATION GRID -->
+  <section class="section-container">
+    <div class="cards-grid">
+      <div class="nav-card">Vùng Đất &amp; Con Người</div>
+      <div class="nav-card">Bản Đồ Điểm Đến</div>
+      <div class="nav-card">Ẩm Thực</div>
+      <div class="nav-card">Văn Hóa</div>
+      <div class="nav-card">Cẩm Nang</div>
+      <div class="nav-card">Thương Hiệu</div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: LAND & PEOPLE -->
+  <section class="content-section">
+    <h2 class="section-title">Vùng Đất &amp; Con Người</h2>
+    <p>
+      Tri Tôn có diện tích 600,08 km² – lớn nhất An Giang. Dân số khoảng 116.000 người, với hơn 34% là đồng bào Khmer. Nơi đây là sự giao thoa của Kinh – Khmer – Chăm – Hoa, tạo nên hệ sinh thái văn hóa đa dạng hiếm có.
+    </p>
+  </section>
+
+  <!-- SECTION 2: DESTINATION MAP -->
+  <section class="content-section">
+    <h2 class="section-title">Bản Đồ Điểm Đến</h2>
+    <div class="destination-grid">
+      <article class="destination-card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500&h=300&fit=crop" alt="Hồ Tà Pạ" />
+        <h3>Hồ Tà Pạ</h3>
+        <p>Hồ nước xanh ngọc bích nổi tiếng.</p>
+      </article>
+      <article class="destination-card">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=500&h=300&fit=crop" alt="Núi Cô Tô" />
+        <h3>Núi Cô Tô</h3>
+        <p>Điểm săn mây và hoàng hôn đẹp nhất.</p>
+      </article>
+      <article class="destination-card">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500&h=300&fit=crop" alt="Tức Dụp" />
+        <h3>Tức Dụp</h3>
+        <p>Di tích lịch sử với hệ thống hang động.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECTION 3: CUISINE -->
+  <section class="content-section">
+    <h2 class="section-title">Ẩm Thực</h2>
+    <div class="food-grid">
+      <div class="food-card">Gà đốt lá chúc</div>
+      <div class="food-card">Bò Tri Tôn</div>
+      <div class="food-card">Thốt nốt</div>
+      <div class="food-card">Tung lò mò</div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: CULTURE & FESTIVALS -->
+  <section class="content-section">
+    <h2 class="section-title">Văn Hóa &amp; Lễ Hội</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <strong>Đua bò Bảy Núi</strong> – Sự kiện lớn nhất năm.
+      </div>
+      <div class="timeline-item">
+        <strong>Chol Chnam Thmay</strong> – Tết Khmer.
+      </div>
+      <div class="timeline-item">
+        <strong>Sene Dolta</strong> – Lễ cúng ông bà.
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: TRAVEL GUIDE -->
+  <section class="content-section">
+    <h2 class="section-title">Cẩm Nang Du Lịch</h2>
+    <p>
+      Tháng 8-11 là mùa đẹp nhất. Chi phí lưu trú 150k–500k. Hotline: 0296 3874 222.
+    </p>
+  </section>
+
+  <!-- SECTION 6: BRAND STORY -->
+  <section class="content-section">
+    <h2 class="section-title">Câu Chuyện Thương Hiệu</h2>
+    <p>
+      Tri Tôn – tiếng gọi của sự nguyên bản. Không phải điểm đến đại trà, mà là nơi con người tìm lại giá trị tự nhiên và văn hóa.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    © Tri Tôn Tourism
+  </footer>
+</body>
+</html>
